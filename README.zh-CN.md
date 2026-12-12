@@ -3,9 +3,11 @@
   <img src="./assets/city-day.webp" alt="Yong Wang · AI for Infrastructure Resilience" width="100%">
 </picture>
 
-[English](./README.md) · **简体中文**
+**[wangyong921.github.io](https://wangyong921.github.io/?lang=zh "个人学术主页")** · [English](./README.md) · **简体中文**
 
-我是**王勇**，哈尔滨工业大学土木工程学院 2024 级博士生，研究方向是**人工智能与基础设施安全韧性**。我早期研究[核电厂结构的地震易损性](https://doi.org/10.1016/j.soildyn.2023.107966)，现在关注局部损伤如何影响城市服务，以及如何利用人工智能辅助防护与[灾后恢复决策](https://doi.org/10.1016/j.aei.2026.105082)。
+我是**王勇**，哈尔滨工业大学土木工程学院 2024 级博士生，师从[谢礼立院士](https://www.cae.cn/cae/html/main/colys/34467982.html)和[翟长海教授](https://homepage.hit.edu.cn/zhaichanghai)。
+
+我的研究方向是**人工智能与基础设施安全韧性**。我早期研究[核电厂结构的地震易损性](https://doi.org/10.1016/j.soildyn.2023.107966)，现在关注局部损伤如何影响城市服务，以及如何利用人工智能辅助防护与[灾后恢复决策](https://doi.org/10.1016/j.aei.2026.105082)。
 
 ## <img src="./assets/book.svg" width="25" height="25" align="absmiddle" alt=""> 代表性研究
 
